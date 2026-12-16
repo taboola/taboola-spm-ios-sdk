@@ -13,7 +13,7 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "TaboolaSDK",
-                      url: "https://taboola-mobile-sdk.s3-us-west-2.amazonaws.com/ios/sdk-binaries/xcframework/official/4.3.4/TaboolaSDK.xcframework.zip",
-                      checksum: "b474bcfa73b709a650816b12b63be21ce16ffeeb3c4610e345f4e2d05f9403d5")
+                      url: "https://taboola-mobile-sdk.s3-us-west-2.amazonaws.com/ios/sdk-binaries/xcframework/beta/4.3.5/beta-1/TaboolaSDK.xcframework.zip",
+                      checksum: "a274a840cdd7a0f147dec3be6c755029aeb87139f52b2bc1579f971a166b956c")
     ]
 )
